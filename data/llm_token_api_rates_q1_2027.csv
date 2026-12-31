@@ -1,0 +1,6 @@
+model,input_usd_per_1m,output_usd_per_1m,cache_hit_usd_per_1m,snapshot
+DeepSeek-V4.1-Flash-1017 (Off-Peak),0.15,0.6,0.003,2026-12
+DeepSeek-V4.1-Flash-1017 (Peak),0.3,1.2,0.006,2026-12
+Claude Sonnet 5.5,2.0,10.0,0.2,2026-12
+Claude Opus 5.5,4.0,20.0,0.4,2026-12
+Claude Fable 5.2,8.0,40.0,0.8,2026-12

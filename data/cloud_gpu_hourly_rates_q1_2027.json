@@ -1,0 +1,89 @@
+{
+  "dataset": "NextWaves Insight Cloud GPU Hourly Rate Cards (Q1 2027 Baseline)",
+  "license": "CC-BY-4.0",
+  "source_snapshot": "2026-12",
+  "calculator_url": "https://nextwavesinsight.com/tools/gpu-inference-tco-calculator/",
+  "guide_url": "https://nextwavesinsight.com/best-cloud-gpu-providers-enterprise-ai-inference-2026/",
+  "rates": [
+    {
+      "gpu": "L4",
+      "vram_gb": 24,
+      "runpod_pod_usd_hr": 0.69,
+      "runpod_serverless_usd_sec": 0.00031,
+      "vast_ai_median_usd_hr": 0.44,
+      "aws_single_usd_hr": 0.81,
+      "aws_8gpu_node_usd_hr": 6.48,
+      "notes": "Small 8B FP16/FP8 workloads"
+    },
+    {
+      "gpu": "L40S",
+      "vram_gb": 48,
+      "runpod_pod_usd_hr": 0.86,
+      "runpod_serverless_usd_sec": 0.00048,
+      "vast_ai_median_usd_hr": 0.78,
+      "aws_single_usd_hr": 1.86,
+      "aws_8gpu_node_usd_hr": 14.88,
+      "notes": "Mid 32B FP8 workloads"
+    },
+    {
+      "gpu": "A100",
+      "vram_gb": 80,
+      "runpod_pod_usd_hr": 1.64,
+      "runpod_serverless_usd_sec": 0.00076,
+      "vast_ai_median_usd_hr": 1.18,
+      "aws_single_usd_hr": 4.1,
+      "aws_8gpu_node_usd_hr": 32.77,
+      "notes": "General enterprise inference"
+    },
+    {
+      "gpu": "RTX Pro 6000",
+      "vram_gb": 96,
+      "runpod_pod_usd_hr": 1.89,
+      "runpod_serverless_usd_sec": 0.00084,
+      "vast_ai_median_usd_hr": 1.55,
+      "aws_single_usd_hr": 4.95,
+      "aws_8gpu_node_usd_hr": 39.6,
+      "notes": "Extra KV-cache headroom vs 80 GB"
+    },
+    {
+      "gpu": "H100 PCIe",
+      "vram_gb": 80,
+      "runpod_pod_usd_hr": 2.39,
+      "runpod_serverless_usd_sec": 0.00116,
+      "vast_ai_median_usd_hr": 2.53,
+      "aws_single_usd_hr": 6.88,
+      "aws_8gpu_node_usd_hr": 55.04,
+      "notes": "AWS single-GPU p5.4xlarge tier"
+    },
+    {
+      "gpu": "H100 SXM",
+      "vram_gb": 80,
+      "runpod_pod_usd_hr": 2.69,
+      "runpod_serverless_usd_sec": 0.00129,
+      "vast_ai_median_usd_hr": 2.75,
+      "aws_single_usd_hr": 6.88,
+      "aws_8gpu_node_usd_hr": 55.04,
+      "notes": "Higher memory bandwidth SXM tier"
+    },
+    {
+      "gpu": "H200",
+      "vram_gb": 141,
+      "runpod_pod_usd_hr": 3.59,
+      "runpod_serverless_usd_sec": 0.00162,
+      "vast_ai_median_usd_hr": 3.45,
+      "aws_single_usd_hr": 7.9,
+      "aws_8gpu_node_usd_hr": 63.2,
+      "notes": "8-GPU minimum node on hyperscalers"
+    },
+    {
+      "gpu": "B200",
+      "vram_gb": 180,
+      "runpod_pod_usd_hr": 8.99,
+      "runpod_serverless_usd_sec": 0.00295,
+      "vast_ai_median_usd_hr": 5.9,
+      "aws_single_usd_hr": 11.2,
+      "aws_8gpu_node_usd_hr": 89.6,
+      "notes": "Frontier MoE and 70B+ FP16"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+gpu,vram_gb,runpod_pod_usd_hr,runpod_serverless_usd_sec,vast_ai_median_usd_hr,aws_single_usd_hr,aws_8gpu_node_usd_hr,notes
+L4,24,0.69,0.00031,0.44,0.81,6.48,Small 8B FP16/FP8 workloads
+L40S,48,0.86,0.00048,0.78,1.86,14.88,Mid 32B FP8 workloads
+A100,80,1.64,0.00076,1.18,4.1,32.77,General enterprise inference
+RTX Pro 6000,96,1.89,0.00084,1.55,4.95,39.6,Extra KV-cache headroom vs 80 GB
+H100 PCIe,80,2.39,0.00116,2.53,6.88,55.04,AWS single-GPU p5.4xlarge tier
+H100 SXM,80,2.69,0.00129,2.75,6.88,55.04,Higher memory bandwidth SXM tier
+H200,141,3.59,0.00162,3.45,7.9,63.2,8-GPU minimum node on hyperscalers
+B200,180,8.99,0.00295,5.9,11.2,89.6,Frontier MoE and 70B+ FP16
